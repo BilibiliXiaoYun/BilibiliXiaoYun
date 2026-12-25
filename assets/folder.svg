@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32" role="img" aria-labelledby="title desc">
+<title id="title">WORDRENAME</title>
+<desc id="desc">Golden pixel folder with documents</desc>
+<defs>
+</defs>
+
+<g shape-rendering="crispEdges">
+<path fill="#131637" d="M3 5h11v2h2v15h-2v2h-11v-2h-2v-15h2Z"/>
+<path fill="#131637" d="M3 8h24v2h2v16h-2v2h-24v-2h-2v-16h2Z"/>
+<path fill="#e99133" d="M3 6h10v1h1v16h-1v1h-10v-1h-1v-16h1Z"/>
+<path fill="#ef9135" d="M3 9h24v1h1v16h-1v1h-24v-1h-1v-16h1Z"/>
+<path fill="#ffe798" d="M3 6h10v1h-10Z"/>
+<path fill="#131637" d="M5 7h15v1h1v14h-1v1h-15v-1h-1v-14h1Z"/>
+<path fill="#a6bcef" d="M5 8h15v14h-15Z"/>
+<path fill="#f5fcff" d="M5 8h14v13h-14Z"/>
+<path fill="#7d9bdc" d="M7 10h7v1h-7Z"/>
+<path fill="#a3b6ec" d="M7 12h10v1h-10Z"/>
+<path fill="#a3b6ec" d="M7 14h9v1h-9Z"/>
+<path fill="#131637" d="M9 3h15v1h1v14h-1v1h-15v-1h-1v-14h1Z"/>
+<path fill="#a6bcef" d="M9 4h15v14h-15Z"/>
+<path fill="#f5fcff" d="M9 4h14v13h-14Z"/>
+<path fill="#7d9bdc" d="M11 6h7v1h-7Z"/>
+<path fill="#a3b6ec" d="M11 8h10v1h-10Z"/>
+<path fill="#a3b6ec" d="M11 10h9v1h-9Z"/>
+<path fill="#131637" d="M1 14h11v1h3v-1h2v-1h14v8h-1v5h-1v2h-2v1H4v-1H2v-5H1Z"/>
+<path fill="#f29d32" d="M2 15h10v1h4v-1h2v-1h12v6h-1v5h-1v2h-2v1H4v-1H3v-5H2Z"/>
+<path fill="#ffcf53" d="M2 15h10v1h4v-1h2v-1h12v4h-1v4h-1v3H4v-3H3v-4H2Z"/>
+<path fill="#fff3a4" d="M2 15h10v1h4v-1h2v-1h12v1H19v1h-2v1h-6v-1H3v3H2Z"/>
+<path fill="#fff8ba" d="M5 19h8v3h-8Z"/>
+<path fill="#ef9639" d="M6 20h6v1h-6Z"/>
+<path fill="#faad39" d="M20 23h6v1h-6Z"/>
+<path fill="#ffb532" d="M28 7h3v1h-3ZM29 5h1v5h-1Z"/>
+</g>
+</svg>

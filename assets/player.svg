@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32" role="img" aria-labelledby="title desc">
+<title id="title">BiliParser</title>
+<desc id="desc">Pink pixel video player</desc>
+<defs>
+</defs>
+
+<g shape-rendering="crispEdges">
+<path fill="#131637" d="M9 2h1v1h-1ZM10 3h1v1h-1ZM11 4h1v1h-1ZM12 5h1v1h-1ZM13 6h1v1h-1ZM14 7h1v1h-1ZM9 3h1v1h-1ZM10 4h1v1h-1ZM11 5h1v1h-1ZM12 6h1v1h-1ZM13 7h1v1h-1ZM14 8h1v1h-1Z"/>
+<path fill="#131637" d="M18 7h1v1h-1ZM19 6h1v1h-1ZM20 5h1v1h-1ZM21 4h1v1h-1ZM22 3h1v1h-1ZM23 2h1v1h-1ZM18 8h1v1h-1ZM19 7h1v1h-1ZM20 6h1v1h-1ZM21 5h1v1h-1ZM22 4h1v1h-1ZM23 3h1v1h-1Z"/>
+<path fill="#131637" d="M6 24h4v1h1v4h-1v1h-4v-1h-1v-4h1Z"/>
+<path fill="#131637" d="M22 24h4v1h1v4h-1v1h-4v-1h-1v-4h1Z"/>
+<path fill="#131637" d="M4 6h24v3h3v16h-3v3h-24v-3h-3v-16h3Z"/>
+<path fill="#bd4174" d="M4 7h24v2h2v16h-2v2h-24v-2h-2v-16h2Z"/>
+<path fill="#fe83b2" d="M4 7h24v2h2v14h-2v2h-24v-2h-2v-14h2Z"/>
+<path fill="#ffd7e3" d="M4 7h24v1h-24Z"/>
+<path fill="#ffd7e3" d="M2 9h1v13h-1Z"/>
+<path fill="#943f77" d="M6 10h17v2h2v10h-2v2h-17v-2h-2v-10h2Z"/>
+<path fill="#282454" d="M7 11h15v2h2v8h-2v2h-15v-2h-2v-8h2Z"/>
+<path fill="#513575" d="M7 11h14v1h-14Z"/>
+<path fill="#44326a" d="M6 12h2v2h-2Z"/>
+<path fill="#fba7cb" d="M12 14h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2Z"/>
+<path fill="#fffff8" d="M12 13h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2Z"/>
+<path fill="#131637" d="M26 11h2v3h-2Z"/>
+<path fill="#ffebbb" d="M26 11h2v2h-2Z"/>
+<path fill="#873362" d="M26 17h2v1h-2Z"/>
+<path fill="#873362" d="M26 19h2v1h-2Z"/>
+<path fill="#873362" d="M26 21h2v1h-2Z"/>
+<path fill="#ffc6d2" d="M5 25h18v1h-18Z"/>
+<path fill="#ed75ba" d="M27 4h3v1h-3ZM28 2h1v5h-1Z"/>
+</g>
+</svg>
